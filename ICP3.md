@@ -11,7 +11,7 @@
 
 4. If the user and computer select the same option it's a tie.
 
-### creating a Game web page using javascript for rock paper and scissors - source code.
+### Creating a Game web page using javascript for rock paper and scissors - source code.
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP3/Doumentations/RPS%20-%20Inputcode1.png)
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP3/Doumentations/RPS%20-%20Inputcode2.png)
@@ -20,7 +20,7 @@
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP3/Doumentations/Rockpaperscissors%20-%20Output.png)
 
-1. User selects an option
+1. When the user selects an option
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP3/Doumentations/Rockpaperscissors%20-%20user%20selection.jpg)
 
@@ -28,7 +28,7 @@
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP3/Doumentations/Rockpaperscissors%20-%20Its%20a%20tie.jpg)
 
-3. Win the Game
+3. Won the Game
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP3/Doumentations/Rockpaperscissors%20-%20won%20the%20game.jpg)
 
