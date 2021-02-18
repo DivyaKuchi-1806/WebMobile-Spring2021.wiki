@@ -9,59 +9,59 @@
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/TodoList-Html.png)
 
-Todo List source code - CSS Part
+### Todo List source code - CSS Part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/ToDo-CSS.png)
 
-Todo List source code - ts Part
+### Todo List source code - ts Part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/ToDo-ts.png)
 
-Todo List source code - spects Part
+### Todo List source code - spects Part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/ToDo-spects.png)
 
-Please find the below screenshot for Count down timer Html - Part
+### Please find the below screenshot for Count down timer Html - Part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/CountDown-Html.png)
 
-Count down timer - CSS part
+### Count down timer - CSS part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Countdown-scss.png)
 
-Count down timer - ts part
+### Count down timer - ts part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Countdown-ts.png)
 
-Count down timer - spects part
+### Count down timer - spects part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Countdown-Spects.png)
 
-Compilation Screenshot
+### Compilation Screenshot
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Compilation.png)
 
-Output MainPage
+### Output MainPage
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Output%20-%20MainPage.png)
 
-Adding Task in Todo list
+### Adding Task in Todo list
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Output%20-%20Add%20task.png)
 
-After Adding the Task
+### After Adding the Task
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Output%20-%20AfterAddingTask.png)
 
-Changing the event
+### Changing the event
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Output%20-%20Change%20timer.png)
 
-Entering new event time
+### Entering new event time
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Output%20-%20Entering%20new%20date.png)
 
-After changing the timings
+### After changing the timings
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Output%20-%20After%20changing%20the%20timings.png)
 
