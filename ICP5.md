@@ -5,6 +5,10 @@
 1. Installed Angular CLI and jode.js in the system.
 2. Developed an application using Angular.
 
+### Angular CLI Installation
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/Angular%20-%20Installed.png)
+
 ### Please find the below screenshot for Todo List Source code - HTML Part
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP5/Documentations/TodoList-Html.png)
