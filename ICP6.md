@@ -2,6 +2,8 @@
 
 As a part of ICP6 created an application in Angular which displays nearby restaurants as well as Creating an application in Angular which displays recipes.
 
+Learned about restful web services and angular services
+
 Please find the below screenshots:
 
 ### AppModule.Html
@@ -66,9 +68,13 @@ Please find the below screenshots:
 
 ### Output MainPage
 
+below is the front end display for the home page which has various options on top like search recipe and contacts us.
+
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Output%20Mainpage.png)
 
 ### Search Recipe
+
+below is the screenshot of the front-end display of the search recipe.
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Search%20Recipe%20Page.png)
 
