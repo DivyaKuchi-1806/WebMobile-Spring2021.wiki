@@ -6,31 +6,31 @@ Learned about restful web services and angular services
 
 Please find the below screenshots:
 
-### AppModule.Html
+### 1. Below is the screenshot for AppModule.Html
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Shopping-Html.png)
 
-### AppModule.css
+### 2. AppModule.css
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Shopping-CSS.png)
 
-### AppComponent.ts
+### 3. AppComponent.ts
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/AppComponent-ts.png)
 
-### AppModule.ts
+### 4. AppModule.ts
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/AppModule-ts.png)
 
-### AppSpec.ts
+### 5. AppSpec.ts
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/AppSpec-Ts.png)
 
-### ApproutingModule.ts
+### 6. ApproutingModule.ts
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Approutingmodule-ts.png)
 
-### Header.Html
+### Please find the below snapshot for Header.Html
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Header-Html.png)
 
@@ -38,7 +38,7 @@ Please find the below screenshots:
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Header-ts.png)
 
-### Home.Html
+### Below is the screenshot for Home.Html
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Home-Html.png)
 
@@ -50,19 +50,19 @@ Please find the below screenshots:
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Home-ts.png)
 
-### Searchmodule.Html
+### 1. Please find the below screenshots for Searchmodule.Html
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Search-html.png)
 
-### Searchmodule.css
+### 2. Searchmodule.css
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Search-Css.png)
 
-### Seachmodule-Spec.ts
+### 3. Seachmodule-Spec.ts
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Search-Spec-Ts.png)
 
-### Searchmodule.ts
+### 4. Searchmodule.ts
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Search-ts.png)
 
@@ -80,9 +80,11 @@ below is the screenshot of the front-end display of the search recipe.
 
 ### Search Results
 
+Please find the below screenshot for search results : 
+
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Search%20Results.png)
 
-### Location
+### Location details
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP6/Documentations/Location.png)
 
