@@ -1,4 +1,4 @@
-in this web, is learned about MEAN stack and Mongo DB.
+In this ICP, I have learned about MEAN stack and Mongo DB.
 
 ### PROCEDURE:
 
