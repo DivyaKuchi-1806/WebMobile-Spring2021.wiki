@@ -1,12 +1,10 @@
 In this ICP, I have learned about MEAN stack and Mongo DB.
 
-### PROCEDURE:
+As a part of ICP developed Library management system application where The user can add and view the books from the collection of books in the library.
 
-To develop a library management system where the user can be added and viewed the books from the collection of books in the library.
+1. Installed node.js and MongoDB server.
 
-## screenshots:
-
-### Below is a screenshot for Book details - CSS.
+### Please find the below screenshots for Book details - CSS.
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookdetailComponent-css.png)
 
