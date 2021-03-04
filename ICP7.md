@@ -4,7 +4,7 @@ In this ICP, I have learned about MEAN stack and Mongo DB.
 
 To develop a library management system where the user can be added and viewed the books from the collection of books in the library.
 
-## screenshots are below for the same.
+## screenshots:
 
 ### Below is a screenshot for Book details - CSS.
 
@@ -22,7 +22,7 @@ To develop a library management system where the user can be added and viewed th
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookdetailComponent-ts.png)
 
-## Below are the details BookComponent - CSS
+## Please find the below screenshot for BookComponent - CSS
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookComponent-CSS.png)
 
@@ -38,7 +38,7 @@ To develop a library management system where the user can be added and viewed th
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookComponent-ts.png)
 
-## Below are the screenshots for BookCreate - CSS
+## Please find the below screenshots for BookCreate - CSS
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookCreateComponent-css.png)
 
@@ -54,7 +54,7 @@ To develop a library management system where the user can be added and viewed th
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookCreateComponent-ts.png)
 
-## Below is the screenshot for BookEdit - CSS
+## Below is the screenshots for BookEdit - CSS
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP7/Documentations/BookEditComponent-css.png)
 
