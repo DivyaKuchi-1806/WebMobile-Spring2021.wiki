@@ -1,6 +1,6 @@
 In this ICP, I have learned about MEAN stack and Mongo DB.
 
-As a part of ICP developed Library management system application where The user can add and view the books from the collection of books in the library.
+As a part of ICP developed a Library management system application where The user can add and view the books from the collection of books in the library.
 
 1. Installed node.js and MongoDB server.
 
