@@ -115,5 +115,3 @@ As a part of ICP developed a Library management system application where The use
 
 Thanks,
 Divya.
-
-
