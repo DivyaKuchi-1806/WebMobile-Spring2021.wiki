@@ -1,5 +1,12 @@
+# ## As a part of ICP8, I have developed a basic login android application by using java JDK and Android studio.
 
+## Procedure:
 
+1. Installed Java JDK
+2. Installed Android studio.
+3. Created a basic login application that will help you to log in to the home page once you enter the correct credentials.
+
+## Please find the below source code screenshots:
 
 ### AndroidMainfest.Xml
 
@@ -44,6 +51,8 @@
 ### Build-Gradle-versions
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP8/Documentation/Build-gradle-Versions.png)
+
+## Please find the below output screenshots:
 
 ### Emulator
 
