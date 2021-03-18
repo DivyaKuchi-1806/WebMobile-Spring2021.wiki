@@ -59,7 +59,7 @@ Successful page
 
 Invalid credentials
 
-![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP8/Documentation/Invalid%20Credentials.png)
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP8/Documentation/Invalid%20Login%20details.png)
 
 Thanks,
 Divya.
