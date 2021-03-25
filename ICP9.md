@@ -8,7 +8,7 @@
 
 ## Please find the below source code screenshots:
 
-AndroidMainfest.Xml
+### AndroidMainfest.Xml
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP9/Documentations/AndroidMainfest-xml.png)
 
