@@ -4,6 +4,8 @@
 
 
 
+## Please find the below source code screenshots:
+
 ### Earthquake.java
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP10/Documentation/Earthquake-java.png)
