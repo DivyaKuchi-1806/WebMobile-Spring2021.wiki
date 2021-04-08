@@ -1,8 +1,10 @@
+# As a part of ICP10, I have developed an earthquake info android application by using java JDK and Android studio.
 
+## Procedure:
 
-
-
-
+1. Developed an earthquake app where it shows all details of recent earthquakes in a particular location.
+2. Once we click on any Earthquake, the user will redirect to the USGS web page, which contains further information about the selected earthquake. 
+3. Learned about Restful Webservices.
 
 ## Please find the below source code screenshots:
 
