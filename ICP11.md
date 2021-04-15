@@ -1,5 +1,12 @@
 # As a part of ICP11, I have developed an application by using all four classes(location activity, camera activity, Audio recording activity, storage activity).
 
+## Procedure:
+
+I have used Android studio and java to develop an application.
+1. Location Activity class: This class display the user current location
+2. Camera Activity class:  by using this class we can take the pictures using a camera and can save those into the gallery.
+3. Audio recording class: We can start and stop the recording.
+4. Storage Class:  using this class we can save and store the information.
 
 
 ## Please find the below source code screenshots:
