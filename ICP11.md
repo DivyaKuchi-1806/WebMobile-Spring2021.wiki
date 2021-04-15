@@ -3,8 +3,8 @@
 ## Procedure:
 
 I have used Android studio and java to develop an application.
-1. Location Activity class: This class display the user current location
-2. Camera Activity class:  by using this class we can take the pictures using a camera and can save those into the gallery.
+1. Location Activity class: This class displays the user current location
+2. Camera Activity class:  By using this class users can take the pictures as well as they can save those into the gallery.
 3. Audio recording class: We can start and stop the recording.
 4. Storage Class:  using this class we can save and store the information.
 
