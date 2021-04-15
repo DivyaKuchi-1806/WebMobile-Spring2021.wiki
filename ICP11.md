@@ -2,7 +2,7 @@
 
 
 
-## Please find the below screenshots for source code
+## Please find the below source code screenshots:
 
 ### ActivityMainfest.xml
 
