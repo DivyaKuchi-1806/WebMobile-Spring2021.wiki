@@ -1,0 +1,78 @@
+
+
+
+
+
+# SQLite Database
+
+## Please find the below source code screenshots
+
+### AndroidMainfest.XMl
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/Androidmanifest-xml.png)
+
+### EmployeeActivity.java
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/EmployeeActivity-java.png)
+
+EmployerActivity.java
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/EmployerActivity-java.png)
+
+### MainActivity.java
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/MainActivity-java.png)
+
+### EmployeeActivity.xml
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/activity_employee-xml.png)
+
+### EmployerActivity.xml
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/activity_employer-xml.png)
+
+### MainActivity.xml
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/activity_main-xml.png)
+
+### Employee list item.xml
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/employee_list_item-xml.png)
+
+### BuildGradle
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/BuildGradle.png)
+
+## Please find the below output screenshots:
+
+### SQLite Main page
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/SQlite-mainpage.png)
+
+### EmployerDetails
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/Employer-details.png)
+
+### UpdateDetails
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/Updated%20details.png)
+
+### DeleteDetails
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/Deleted%20row%20information.png)
+
+### EmployeeDetails
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/Employee%20details.png)
+
+### UpdateRecords
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/SQLite/Updated%20records.png)
+
+
+# FireBase Database
+
+
+
+
+
