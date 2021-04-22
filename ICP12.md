@@ -1,6 +1,8 @@
+# As a part of ICP, I have created a mobile application where we can add/delete/update employee details in the SQLite database and sign in and storing the information in the Firebase database.
 
+## Procedure:
 
-
+1.Learned about storing the information in SQLite Database and Firebase Database.
 
 
 # SQLite Database
