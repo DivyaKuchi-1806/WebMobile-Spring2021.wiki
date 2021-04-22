@@ -85,27 +85,40 @@ EmployerActivity.java
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/HomeActivity.png)
 
+### Login Activity
 
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Login%20Activity.png)
 
+### Welcome Activity
 
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/WelcomeActivity.png)
 
+### ForgetPasswordActivity
 
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Forget%20password%20Activity.png)
 
+## Please find the below output screenshots:
 
+Firebase Mainpage:
 
-
-
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-mainpage.png)
 
 ### Firebase Signup
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-signup.png)
 
-
 ### Firebase Sign in
 
 ![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-sigin.png)
 
+### Enter Data into the database
 
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-enter%20data.png)
 
+### Save the data in the database
 
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-save%20data.png)
+
+Thanks,
+Divya.
 
