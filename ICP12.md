@@ -72,6 +72,36 @@ EmployerActivity.java
 
 # FireBase Database
 
+## Please find the below source code screenshots:
+
+### AndroidMainfext.xml
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/AndroidMainfest.png)
+
+### Home Activity
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/HomeActivity.png)
+
+
+
+
+
+
+
+
+
+
+
+
+### Firebase Signup
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-signup.png)
+
+
+### Firebase Sign in
+
+![](https://github.com/DivyaKuchi-1806/WebMobile-Spring2021/blob/main/ICP12/Documentation/Firebase/Firebase-sigin.png)
+
 
 
 
