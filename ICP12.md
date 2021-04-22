@@ -2,8 +2,8 @@
 
 ## Procedure:
 
-1.Learned about storing the information in SQLite Database and Firebase Database.
-
+1.Learned about SQLite and firebase database operations.
+2.To develop a firebase and sq lite app where it does all CRUD operations.
 
 # SQLite Database
 
