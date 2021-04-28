@@ -5,10 +5,14 @@
 ### The application will work like below:
 
 1.Application use case speech to text.
+
 2.As soon as the app opens, it will say hello to us.
-4.Once the user said hello, the app will ask what is your name.
-5.Once we tell our name it will extract the name of the user and then save it as editor level.
-6.Later if we ask some basic questions, it will give a reply to us.
+
+3.Once the user said hello, the app will ask what is your name.
+
+4.Once we tell our name it will extract the name of the user and then save it as editor level.
+
+5.Later if we ask some basic questions, it will give a reply to us.
 
 ## Please find the below source code screenshots:
 
