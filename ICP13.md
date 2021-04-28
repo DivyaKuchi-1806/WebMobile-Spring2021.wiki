@@ -1,4 +1,4 @@
-# As a part of ICP, I have developed a medical assistant mobile application. that will assist the user with some basic trained questions.
+# As a part of ICP, I have developed a medical assistant mobile application. That will assist the user with some basic trained questions.
 
 ## Procedure:
 
